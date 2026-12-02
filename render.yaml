@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: n64-cartucho-maldito
+    runtime: node
+    plan: free
+    buildCommand: echo
+    startCommand: node server.js
+    healthCheckPath: /healthz

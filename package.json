@@ -1,0 +1,14 @@
+{
+  "name": "n64-cartucho-maldito",
+  "version": "1.0.0",
+  "description": "N64: Cartucho Maldito — jogo de terror psicológico retrô, por :3",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
